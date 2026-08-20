@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF8F5;
+    color: #2D3748;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* Custom Soothing Glassmorphism & Micro-animations */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 30px -10px rgba(62, 180, 137, 0.08);
+}
+
+.glass-card-soothing {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(247, 244, 238, 0.8) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.04), 0 0 12px 0 rgba(62, 180, 137, 0.06);
+}
+
+/* Duolingo-style Tactile 3D Buttons in Soothing Palette */
+.btn-3d-sage {
+  background-color: #3EB489;
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 0 #2E936D, 0 10px 20px -5px rgba(62, 180, 137, 0.3);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-3d-sage:hover {
+  background-color: #45c496;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #2E936D, 0 14px 25px -5px rgba(62, 180, 137, 0.35);
+}
+.btn-3d-sage:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #2E936D, 0 4px 10px -2px rgba(62, 180, 137, 0.2);
+}
+
+.btn-3d-lavender {
+  background-color: #8B5CF6;
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 0 #7C3AED, 0 10px 20px -5px rgba(139, 92, 246, 0.3);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-3d-lavender:hover {
+  background-color: #9767FA;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #7C3AED, 0 14px 25px -5px rgba(139, 92, 246, 0.35);
+}
+.btn-3d-lavender:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #7C3AED, 0 4px 10px -2px rgba(139, 92, 246, 0.2);
+}
+
+.btn-3d-peach {
+  background-color: #FF8A65;
+  color: #FFFFFF;
+  box-shadow: 0 6px 0 0 #E66A42, 0 10px 20px -5px rgba(255, 138, 101, 0.3);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-3d-peach:hover {
+  background-color: #ff9876;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #E66A42;
+}
+.btn-3d-peach:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 0 #E66A42;
+}
+
+.btn-3d-neutral {
+  background-color: #FFFFFF;
+  color: #4A5568;
+  border: 2px solid #E2E8F0;
+  box-shadow: 0 5px 0 0 #CBD5E1, 0 8px 15px -3px rgba(0, 0, 0, 0.05);
+  transition: all 0.15s ease;
+}
+.btn-3d-neutral:hover {
+  background-color: #F8FAFC;
+  border-color: #CBD5E1;
+  transform: translateY(-2px);
+}
+.btn-3d-neutral:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 0 #CBD5E1;
+}
+
+/* Pulsing aura & path connectors */
+.path-line-dot {
+  background-image: radial-gradient(circle, #3EB489 30%, transparent 31%);
+  background-size: 16px 16px;
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Fade-in utility */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.35s ease forwards;
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
